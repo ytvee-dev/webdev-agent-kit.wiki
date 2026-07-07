@@ -1,0 +1,4 @@
+- Cursor
+- Codex
+- VS Code (codex)
+- VS Code (claude
